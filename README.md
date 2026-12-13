@@ -1,2 +1,15 @@
-# gwynethescosar.github.io
-Personal portfolio showcasing my projects, skills, and experience.
+# Personal Portfolio
+
+My personal portfolio website showcasing my projects, technical skills, and journey into software development and data engineering.
+
+## Live Website
+
+https://somnimis.github.io
+
+## Built With
+
+- React
+- TypeScript
+- Tailwind CSS
+- Vite 
+
