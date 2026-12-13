@@ -4,7 +4,7 @@ My personal portfolio website showcasing my projects, technical skills, and jour
 
 ## Live Website
 
-https://somnimis.github.io
+https://gwynethescosar.github.io
 
 ## Built With
 
